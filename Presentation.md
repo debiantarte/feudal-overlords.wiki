@@ -11,3 +11,6 @@ The game is locally multiplayer, so on the same machine, each player plays durin
 
 
 At the end of the game, if one player has gathered enough troops, he can send his troops towards the enemy capital and win the game.
+
+
+[[back to home | Home]]
