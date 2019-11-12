@@ -29,8 +29,8 @@ If the defending troops are reduced to zero and there are still troops available
 
 A player may instead right click on one of his own territories. This does not create an attack order, instead, (currently, same as above, may change in the future) all troops available join the available troops of the target territory.
 
-### What may change
+### Features We Would Have Liked To Add
 
-If we have enough time to code it, on right click, a preview of the troops' movement will be shown. The player then may cancel it, fine tune the amount of troops to send, and/or accept it.
+If we had enough time to code it, on right click, a preview of the troops' movement would be shown. The player then may cancel it, fine tune the amount of troops to send, and/or accept it.
 
 [[back to home | Home]]
