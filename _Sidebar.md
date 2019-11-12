@@ -1,3 +1,5 @@
-[[Home | Home]]
-[[Presentation | Presentation]]
-[[Gameplay Overview | Gameplay Overview]]
+**[[Home | Home]]**
+***
+**[[Presentation | Presentation]]**
+***
+**[[Gameplay Overview | Gameplay Overview]]**
