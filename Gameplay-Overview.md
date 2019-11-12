@@ -32,3 +32,5 @@ A player may instead right click on one of his own territories. This does not cr
 ### What may change
 
 If we have enough time to code it, on right click, a preview of the troops' movement will be shown. The player then may cancel it, fine tune the amount of troops to send, and/or accept it.
+
+[[back to home | Home]]
